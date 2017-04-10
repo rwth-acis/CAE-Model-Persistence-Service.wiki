@@ -5,7 +5,13 @@ In order to use [MobSOS](https://github.com/rwth-acis/mobsos) with the CAE to ge
   * Number of services
   * Number of frontend components
 * Microservices
+  * Database schema complexity (number of tables, ...)
+  * API complexity (are services fulfilling a single purpose or more complex ones?)
+    * Number of endpoints / type of endpoints
+  * Response media types
 * Frontends
   * Number of elements (to measure complexity of frontends)
+  * Number / type of backend calls
+  * Consumed media types
 * General metrics
-  * Time to first deploy
+  * Time spent editing
