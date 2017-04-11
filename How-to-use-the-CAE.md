@@ -11,8 +11,11 @@ Use the property browser to fill in the properties different nodes have, most of
  
 ### Frontend Space
 The frontend space can be found [here](http://cloud10.dbis.rwth-aachen.de:8081/spaces/CAEFrontend).
-TBC
+It is basically the same as the microservice space, with the addition of a live preview widget, that will display the frontend widget you are developing as you do so. For this to work, the model has to have been stored at least once.
 
 ### Application Space
 The application space can be found [here](http://cloud10.dbis.rwth-aachen.de:8081/spaces/CAEApplication).
-TBC
+It consists of a canvas and a list of stored front- and backends. They can be added to the canvas like adding regular nodes. After storing your application you can use the "deploy" button. This will build all your components and create a docker image with them, starting it in a test environment. Watch the console output displayed in the persistence widgets for errors. 
+
+If everything goes fine, the frontend of your freshly deployed service can be found [here](http://cloud10.dbis.rwth-aachen.de:8088/). The service you developed will be running [here](http://cloud10.dbis.rwth-aachen.de:8086/).
+Note that with the current configuration of our CAE deployment only one application can be deployed at a time for testing purposes. If you deploy another application, the old one will be replaced by it.
