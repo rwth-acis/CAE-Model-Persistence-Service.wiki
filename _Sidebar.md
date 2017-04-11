@@ -3,5 +3,5 @@
   * [How to use the CAE](https://github.com/rwth-acis/CAE-Model-Persistence-Service/wiki/How-to-use-the-CAE)
 * For developers:
   * [Deployment and Configuration](https://github.com/rwth-acis/CAE-Model-Persistence-Service/wiki/Deployment-and-Configuration)
-  * Metrics
-  * Services
+  * [Metrics](https://github.com/rwth-acis/CAE-Model-Persistence-Service/wiki/Metrics)
+  * [Services](https://github.com/rwth-acis/CAE-Model-Persistence-Service/wiki/Services)
