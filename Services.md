@@ -3,6 +3,11 @@ The CAE is realised by two services, the [model persistence service](https://git
 ## Model Persistence Service
 
 ### API
+|Path|Type|Parameter|Response|Description|
+|---|---|---|---|---|
+|/models/|POST| - |Created, bad request, conflict or internal error|Entry point for storing a model to the database.|
+tbc
+
 
 
 ## Code Generation Service
