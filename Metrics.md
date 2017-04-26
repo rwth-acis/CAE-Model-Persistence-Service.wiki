@@ -15,3 +15,12 @@ In order to use [MobSOS](https://github.com/rwth-acis/mobsos) with the CAE to ge
   * Consumed media types
 * General metrics
   * Time spent editing
+
+## CAE metrics as defined in success model
+* Model quality
+  * Component complexity
+    * Average number of services in application
+    * Average number of frontend components in application
+    * Average number of databases in microservice
+    * Average number of tables in microservice
+    * Average number of columns in table
