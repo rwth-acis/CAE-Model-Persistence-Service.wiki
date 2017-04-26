@@ -29,3 +29,10 @@ In order to use [MobSOS](https://github.com/rwth-acis/mobsos) with the CAE to ge
     * Average number of HTTP payloads in microservice
     * Average number of Internal Service Calls
     * Average number of Service Call Parameters
+    * Average number of HTML element
+    * Average number of functions
+    * Average number of events
+    * Average number of IWC reponses
+    * Average number of IWC calls
+    * Average number of input parameters
+    * Average number of microservice calls
