@@ -24,3 +24,8 @@ In order to use [MobSOS](https://github.com/rwth-acis/mobsos) with the CAE to ge
     * Average number of databases in microservice
     * Average number of tables in microservice
     * Average number of columns in table
+    * Average number of HTTP methods in microservice
+    * Average number of HTTP responses in microservice
+    * Average number of HTTP payloads in microservice
+    * Average number of Internal Service Calls
+    * Average number of Service Call Parameters
