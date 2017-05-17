@@ -9,14 +9,14 @@ To set up your own CAE instance some work is required. This should give you an o
 ### 1. Building the CAE services
 Build the model persistence service and code generation service from source as described above. You can also download jar files from the GitHub releases, but building the current master branch is recommended.
 
-### 2. The GitHub organization and the CAE Templates
-The CAE uses GitHub organizations as a central place for its generated code's repositories. Create a GitHub organization and enter its name in the [code generation service's](https://github.com/rwth-acis/CAE-Code-Generation-Service) .properties file. Then fork the [CAE-Template repository](https://github.com/rwth-acis/CAE-Templates) to your organization. The default name is CAE-Templates, if you want to use another one, e.g. your own templates, change the name in the .properties file.
-
-### 3. Setting up a database
+### 2. Setting up a database
 The model persistence service needs a database to store model data. JDBC is used for database connectivity and the .properties file contains the corresponding settings. By default it contains settings for a mysql database, just fill in the schema, user and password you want to use. To initialize your database for use with the model persistence service import the ModelPersistenceService_Database.sql file frome the database folder. By default the database name "commedit" is assumed.
 
+### 3. The GitHub organization and the CAE Templates
+The CAE uses GitHub organizations as a central place for its generated code's repositories. Create a GitHub organization and enter its name in the [code generation service's](https://github.com/rwth-acis/CAE-Code-Generation-Service) .properties file. Then fork the [CAE-Template repository](https://github.com/rwth-acis/CAE-Templates) to your organization. The default name is CAE-Templates, if you want to use another one, e.g. your own templates, change the name in the .properties file.
+
 ### 4. Setting up the ROLE-SDK
-The CAE's frontend consists of widgets in a ROLE environment. To set up your own [ROLE-SDK](https://github.com/rwth-acis/ROLE-SDK) instance follow the information provided in their repository. You need maven to build the latest ROLE-SDK version, alternatively you can use a binary release provided by the ROLE project.
+The CAE's frontend consists of widgets in a ROLE environment. To set up your own [ROLE-SDK](https://github.com/rwth-acis/ROLE-SDK) instance follow the information provided in their repository. You need maven to build the latest ROLE-SDK version, alternatively you can use a binary release provided by the ROLE project. (Please use the develop-noDUI branch for the moment.)
 
 ### 5. Setting up the CAE Frontend
 The next step consists of preparing the CAE frontend in the form of widgets for the ROLE instance you created. The CAE uses [SyncMeta](https://github.com/rwth-acis/syncmeta) widgets together with some additional widgets available at [CAE-Frontend](https://github.com/rwth-acis/CAE-Frontend). Please follow the instructions provided in the SyncMeta repository to build the widgets. For the additional widgets there are detailed instructions available in the widgets subdirectory of the CAE-Frontend repository, but the process is similar.
