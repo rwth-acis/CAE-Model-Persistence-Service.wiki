@@ -34,6 +34,8 @@ The widgets can than be added by using the little plus button in the widget list
 In the modal enter the url to the xml file of the widget you want to add.
 ![Modal](http://i.imgur.com/LMtVzGW.png)
 
+Lists of widgets needed for each space can be found [here](https://github.com/rwth-acis/CAE-Model-Persistence-Service/wiki/Standard-space-configurations).
+
 It might be useful to check your browser's console for any errors that might occur due to misconfiguration, such as wrong paths. If that is the case, re-run the build scripts with the correct parameters or do a manual replacement and create an issue or, even better, a pull request if something is missing from the scripts.
 
 Finally you need to import the respective metamodel for each space, according to its task. The metamodels can be found in the [CAE-Frontend repository](https://github.com/rwth-acis/CAE-Frontend/tree/master/metaModels). For loading them into the space, the import widget is used:
