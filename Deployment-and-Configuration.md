@@ -17,9 +17,15 @@ The CAE uses GitHub organizations as a central place for its generated code's re
 
 ### 4. Setting up the ROLE-SDK
 The CAE's frontend consists of widgets in a ROLE environment. To set up your own [ROLE-SDK](https://github.com/rwth-acis/ROLE-SDK) instance follow the information provided in their repository. You need maven to build the latest ROLE-SDK version, alternatively you can use a binary release provided by the ROLE project. (Please use the develop-noDUI branch for the moment.)
+The CAE frontend uses three ROLE spaces, so go ahead and create them now. You will find direction how to do this in your browser if you open your ROLE installation, this is usually at [127.0.0.1:8073](127.0.0.1:8073). You can name the spaces however you like, but in general they will be called something like:
+* CAEFrontend
+* CAEMicroservice, and
+* CAEApplication
+
+In the next step you will add the necessary widgets for each space.
 
 ### 5. Setting up the CAE Frontend
-The next step consists of preparing the CAE frontend in the form of widgets for the ROLE instance you created. The CAE uses [SyncMeta](https://github.com/rwth-acis/syncmeta) widgets together with some additional widgets available at [CAE-Frontend](https://github.com/rwth-acis/CAE-Frontend). Please follow the instructions provided in the SyncMeta repository to build the widgets. For the additional widgets there are detailed instructions available in the widgets subdirectory of the CAE-Frontend repository, but the process is similar.
+This step consists of preparing the CAE frontend in the form of widgets for the ROLE instance you created. The CAE uses [SyncMeta](https://github.com/rwth-acis/syncmeta) widgets together with some additional widgets available at [CAE-Frontend](https://github.com/rwth-acis/CAE-Frontend). Please follow the instructions provided in the SyncMeta repository to build the widgets. For the additional widgets there are detailed instructions available in the widgets subdirectory of the CAE-Frontend repository, but the process is similar.
 While ```grunt connect``` can be used to serve the widgets it is recommended to serve them together with the SyncMeta widgets with a webserver of your choice.
 The widgets can than be added by using the little plus button in the widget list:
 
@@ -29,3 +35,7 @@ In the modal enter the url to the xml file of the widget you want to add.
 ![Modal](http://i.imgur.com/LMtVzGW.png)
 
 It might be useful to check your browser's console for any errors that might occur due to misconfiguration, such as wrong paths. If that is the case, re-run the build scripts with the correct parameters or do a manual replacement and create an issue or, even better, a pull request if something is missing from the scripts.
+
+Finally you need to import the respective metamodel for each space, according to its task. The metamodels can be found in the [CAE-Frontend repository](https://github.com/rwth-acis/CAE-Frontend/tree/master/metaModels). For loading them into the space, the import widget is used:
+
+![Imgur](http://i.imgur.com/k7DBSHM.png)
