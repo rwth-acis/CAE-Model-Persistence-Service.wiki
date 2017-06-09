@@ -1,0 +1,1 @@
+This is a list of widgets for each space of the CAE in its standard configuration.
